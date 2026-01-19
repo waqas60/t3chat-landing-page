@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --foreground-color: oklch(83.98% 0.0387 309.539);
+  --background-color: oklch(55% 0.1853 4.0994);
+}
+
+body {
+  background-color: oklch(15.84% 0.015 346.32);
+  color: var(--foreground-color);
+  height: 100vh;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.input-design {
+  outline: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: oklch(20.87% 0.0195 332.835);
+  font-size: 14px;
+  color: oklch(75.98% 0.0387 309.539);
+  border: 1px solid oklch(45.87% 0.0195 332.835);
+}
+
+label {
+  font-size: 14px;
+}
+
+::selection {
+  background-color: var(--background-color);
+}
+
+img {
+  background: none;
+  user-select: none;
+}
+
+button {
+  user-select: none;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  align-items: center;
+  position: fixed;
+  width: 60%;
+  transition: all 0.3s ease;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-left p {
+  font-weight: bold;
+}
+
+.t3ChatLogo {
+  background-color: var(--background-color);
+  border-radius: 15px;
+  padding: 8px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 320px;
+}
+
+.nav-right p {
+  font-weight: bold;
+}
+
+.nav-right button {
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: oklch(46.07% 0.1853 4.0994);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+  transition: background-color 1ms ease-in-out;
+}
+
+.nav-right button:hover {
+  background-color: oklch(40% 0.1853 4.0994);
+}
+
+.nav-right button img {
+  width: 15px;
+}
+
+.navbar-scroll {
+  background: oklch(26.34% 0.0219 309.475);
+  padding: 15px;
+  backdrop-filter: blur(2000px);
+  border-radius: 20px;
+}
+
+
+

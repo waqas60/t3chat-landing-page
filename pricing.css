@@ -1,0 +1,67 @@
+.pricing-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin: 0 40px;
+}
+
+.pricing-card {
+  background-color: oklch(28.03% 0.0232 307.541);
+  padding: 40px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card-2 {
+  background-color: oklch(46.07% 0.1853 4.0994);
+}
+
+.card-2-btn {
+  background-color: black;
+}
+
+.pricing-type {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.pricing-number {
+  font-size: 48px;
+}
+
+.pricing-number span {
+  font-size: 13px;
+}
+
+.pricing-enterprise {
+  font-size: 13px;
+}
+
+.pricing-description {
+  font-size: 13px;
+}
+
+.pricing-features {
+  font-size: 13px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+
+.pricing-features p {
+  display: flex;
+  gap: 10px;
+}
+
+.pricing-btn {
+  padding: 14px;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.separator-line {
+  height: 1px;
+  background-color: oklch(32.86% 0.0154 343.446);
+}

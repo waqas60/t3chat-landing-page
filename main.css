@@ -1,0 +1,131 @@
+main {
+  display: flex;
+  justify-content: center;
+  margin-top: 130px;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.popUpMessage {
+  font-size: 10px;
+  font-weight: bold;
+  border: 1px solid oklch(30.9% 0 0);
+  padding: 4px 8px;
+  border-radius: 10%;
+  color: var(--foreground-color);
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  letter-spacing: 0.02rem;
+}
+
+.dot {
+  background-color: oklch(46.07% 0.1853 4.0994);
+  width: 9px;
+  height: 8px;
+  border-radius: 50%;
+  animation: blinking 2.5s linear infinite;
+}
+
+@keyframes blinking {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  text-align: center;
+  width: 530px;
+}
+
+.hero p {
+  text-align: center;
+  width: 340px;
+  letter-spacing: 0.025rem;
+  line-height: 1.5;
+  color: oklch(70.4% 0.0372 307.103);
+}
+
+.hero-description {
+  font-size: 14px;
+}
+
+.hero button {
+  border: none;
+  border-radius: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 1ms ease-in-out;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 18px;
+  color: white;
+}
+
+.hero-chatbtn {
+  padding: 12px 36px;
+  background-color: oklch(46.07% 0.1853 4.0994);
+}
+
+.hero-chatbtn:hover {
+  background-color: oklch(40% 0.1853 4.0994);
+}
+
+.hero-sendFeedback-btn {
+  padding: 8px 16px;
+  background-color: oklch(21.87% 0.0195 332.835);
+  border: 1px solid black;
+  transition: all 0.15ms ease-in-out;
+}
+
+.hero-sendFeedback-btn:hover {
+  padding: 8px 16px;
+  background-color: oklch(26.87% 0.0195 332.835);
+  color: white;
+  display: inline-flex;
+}
+
+.hero-msg {
+  font-size: 11px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-img {
+  margin-top: 82px;
+  margin-bottom: 82px;
+  background-color: oklch(26.87% 0.0195 332.835);
+  padding: 16px;
+  border-radius: 12px;
+  display: inline-flex;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 950px;
+  border-radius: 10px;
+  display: block;
+}
+@media (max-width: 786px) {
+  .hero h1 {
+    font-size: 20px;
+  }
+}
